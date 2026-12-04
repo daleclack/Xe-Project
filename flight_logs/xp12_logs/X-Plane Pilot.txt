@@ -170,4 +170,7 @@ I
 2 261016    YSBK    YSRI   1   0.2   0.0   0.0   0.2  24-839  sabre 6_xp12
 2 261018    YSRI    YSSY   1   0.4   0.0   0.0   0.3  N790DL  Car_Bonanza_xp12
 2 261018    TNCM    TFFG   1   0.1   0.0   0.0   0.1  N790DL  Car_Bonanza_xp12
+2 261115    TFFG    TNCM   1   0.1   0.0   0.0   0.1  F227NM  f4u_xp12
+2 261115    KCGX    KCGX   0   0.1   0.0   0.0   0.0  F227NM  f4u_xp12
+2 261115    KCGX    KORD   1   0.1   0.0   0.0   0.1  F227NM  f4u_xp12
 99
