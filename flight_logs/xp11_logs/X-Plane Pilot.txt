@@ -91,4 +91,19 @@ I
 2 261019    KORD    KPWK   1   0.1   0.0   0.0   0.0  N790DL  Car_Bonanza
 2 261019    KPWK    KPWK   0   0.2   0.0   0.0   0.0  N790DL  Car_Bonanza
 2 261020    TNCM    TFFG   1   0.2   0.0   0.0   0.0  N790DL  Car_Bonanza
+2 261022    TFFG    TQPF   1   0.1   0.0   0.0   0.0  N790DL  Car_Bonanza
+2 261022    TQPF    TQPF   0   0.5   0.0   0.0   0.0  N790DL  Car_Bonanza
+2 261106    TNCM    TNCS   1   0.3   0.0   0.0   0.0  N790DL  Car_Bonanza
+2 261106    TNCS    TNCS   1   0.1   0.0   0.0   0.0  N790DL  Car_Bonanza
+2 261107    TNCS    TNCE   1   0.2   0.0   0.0   0.0  N790DL  Car_Bonanza
+2 261116    PHNL    PHMK   1   0.2   0.0   0.0   0.0  F227NM  f4u
+2 261117    PHMK    PHLU   1   0.1   0.0   0.0   0.0  N790DL  Car_Bonanza
+2 261118    PHLU    PHOG   1   0.2   0.0   0.0   0.0  F227NM  f4u
+2 261123    PHOG    PHHN   1   0.2   0.0   0.0   0.0  N790DL  Car_Bonanza
+2 261123    PHHN    PHUP   1   0.2   0.0   0.0   0.0  F227NM  f4u
+2 261125    PHUP    PHUP   1   0.1   0.0   0.0   0.0  F227NM  f4u
+2 261130    PHHN    PHUP   1   0.2   0.0   0.0   0.0  F227NM  f4u
+2 261130    PHUP    PHUP   0   0.1   0.0   0.0   0.0  F227NM  f4u
+2 261204    PHUP    PHMU   1   0.2   0.0   0.0   0.0  N790DL  Car_Bonanza
+2 261204    TNCM    TFFG   1   0.1   0.0   0.0   0.0  N790DL  Car_Bonanza
 99
