@@ -7,5 +7,7 @@ From "Kanon" to "Summer Pockets", thank you, "Key" and Maeda Jun! I will go to t
 Xe Project/FlyCat, October 8, 2026
 (Revision 1: October 25, 2026)
 
+Update on December 8, 2026: Rest in peace, Maeda Jun!
+
 ![Xe Project Logo](./xe_logo.svg)
 ![FlyCat Logo](./flycat.svg)
