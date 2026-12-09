@@ -1,6 +1,6 @@
 # AI usege notes for FlyCat Liveries
 
-### FlyCat Classic: AI generated content are deprecated
+### FlyCat Standard: AI generated content are deprecated
 
 The liveries related to Nacho Neko and other drawing from Nacho Neko (e.g. Nekoha Shizuku, Kurageu Roa)
 
