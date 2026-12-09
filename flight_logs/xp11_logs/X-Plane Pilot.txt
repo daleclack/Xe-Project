@@ -106,4 +106,6 @@ I
 2 261130    PHUP    PHUP   0   0.1   0.0   0.0   0.0  F227NM  f4u
 2 261204    PHUP    PHMU   1   0.2   0.0   0.0   0.0  N790DL  Car_Bonanza
 2 261204    TNCM    TFFG   1   0.1   0.0   0.0   0.0  N790DL  Car_Bonanza
+2 261207    TFFG    TNCM   1   0.2   0.0   0.0   0.0  24-839  sabre 6
+2 261209    TNCM    TQPF   1   0.2   0.0   0.0   0.0  N790DL  Car_Bonanza
 99
